@@ -1,0 +1,358 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght=400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BACKGROUND UTAMA HITAM PEKAT */
+body.bg-dark-theme {
+    background-color: #050508;
+    color: #ffffff;
+    background-image: linear-gradient(180deg, #050508 0%, #0a0a12 100%);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* LOADING SCREEN (HITAM & NEON) */
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #020204;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease, visibility 0.5s;
+    padding: 20px;
+}
+
+.loader-content {
+    text-align: center;
+    width: 100%;
+}
+
+.loader-logo {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #ffffff;
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px #ff003c, 0 0 30px #00a2ff;
+    animation: pulse 1.5s infinite alternate;
+    letter-spacing: 2px;
+}
+
+/* PEMBUNGKUS LOGO DI LOADING SCREEN */
+.spinner-container {
+    position: relative;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.spinner {
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    border: 5px solid #111118;
+    border-top: 5px solid #ff003c;
+    border-bottom: 5px solid #00a2ff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.loader-img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 10px rgba(0, 162, 255, 0.5);
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.97); opacity: 0.8; }
+    100% { transform: scale(1.03); opacity: 1; }
+}
+
+/* CONTAINER UTAMA (RESPONSIF HP & PC) */
+.container {
+    max-width: 1000px;
+    margin: 15px auto;
+    padding: 15px;
+    background: #09090e;
+    border-radius: 12px;
+    border-left: 3px solid #ff003c;
+    border-right: 3px solid #00a2ff;
+    border-top: 1px solid #1c1c28;
+    border-bottom: 1px solid #1c1c28;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.9), 0 0 15px rgba(255, 0, 60, 0.15), 0 0 15px rgba(0, 162, 255, 0.15);
+}
+
+/* NAVBAR TABS */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #12121f;
+    padding-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    background: #11111a;
+    color: #888899;
+    border: 1px solid #1f1f33;
+    padding: 10px 20px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+    border-color: #ff003c;
+    box-shadow: 0 0 10px rgba(255, 0, 60, 0.3);
+}
+
+.nav-link.active {
+    background: #00a2ff;
+    color: #000000;
+    border-color: #00a2ff;
+    box-shadow: 0 0 15px rgba(0, 162, 255, 0.4);
+}
+
+/* HEADER & STYLE LOGO UTAMA */
+header {
+    text-align: center;
+    padding: 10px 0 25px 0;
+}
+
+.logo-wrapper {
+    margin-bottom: 15px;
+}
+
+.dashboard-logo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00a2ff;
+    box-shadow: 0 0 20px rgba(0, 162, 255, 0.4), 0 0 10px rgba(255, 0, 60, 0.3);
+    transition: transform 0.5s ease;
+}
+
+.dashboard-logo:hover {
+    transform: scale(1.08) rotate(5deg);
+}
+
+h1.guild-name {
+    font-size: 2.8rem;
+    font-weight: 900;
+    background: linear-gradient(to right, #00a2ff, #ff003c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    filter: drop-shadow(0 0 10px rgba(0, 162, 255, 0.2));
+}
+
+h2.hashtag {
+    font-size: 1.1rem;
+    color: #ffffff;
+    margin-top: 5px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #ff003c;
+}
+
+/* TAB DISPLAY DISPLAY */
+.tab-content {
+    display: none;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* SECTIONS */
+.section { padding: 10px 0; text-align: center; }
+.no-border { border: none !important; }
+
+.section h3 {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.about-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #b0b0c0;
+    max-width: 800px;
+    margin: 0 auto;
+    background: #0d0d14;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #161624;
+    text-align: justify;
+}
+
+.about-text strong { color: #00a2ff; }
+.about-text em { color: #ff003c; font-style: normal; font-weight: bold; }
+
+/* STRUKTUR ORGANISASI */
+.hierarchy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.rank-box {
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    max-width: 100%;
+}
+
+.leader { 
+    background: #ff003c; 
+    color: #ffffff; 
+    width: 240px; 
+    box-shadow: 0 0 20px rgba(255, 0, 60, 0.4);
+}
+
+.co-leaders { 
+    display: flex; 
+    gap: 15px; 
+    width: 100%; 
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.co-leader { 
+    background: #00a2ff; 
+    color: #000000; 
+    width: 180px; 
+    box-shadow: 0 0 15px rgba(0, 162, 255, 0.3);
+}
+
+.members-title {
+    margin-top: 20px; 
+    color: #ffffff; 
+    border-bottom: 2px solid #161624; 
+    padding-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1rem;
+}
+
+.members-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 850px;
+    margin-top: 10px;
+}
+
+.member {
+    background: #0d0d14;
+    border: 1px solid #1c1c2c;
+    color: #c0c0d0;
+    padding: 12px;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.member:hover {
+    background: #11111f;
+    color: #ffffff;
+    border-color: #ff003c;
+    box-shadow: 0 0 10px rgba(255, 0, 60, 0.2);
+    transform: translateY(-3px);
+}
+
+/* STYLE KHUSUS GALERI MOMENTS */
+.moments-subtitle { color: #777788; margin-bottom: 20px; font-size: 0.85rem; }
+.moments-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.moment-card {
+    background: #0d0d14;
+    border: 2px solid #1c1c2c;
+    border-radius: 8px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+.moment-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.moment-card:hover .moment-img {
+    transform: scale(1.05);
+}
+
+audio { display: none; }
+
+/* MEDIA QUERIES UNTUK LAYAR PC ATAU LAPTOP */
+@media (min-width: 600px) {
+    h1.guild-name { font-size: 4.2rem; letter-spacing: 6px; }
+    .loader-logo { font-size: 2.8rem; }
+    .dashboard-logo { width: 140px; height: 140px; }
+    .spinner-container { width: 120px; height: 120px; }
+    .spinner { width: 120px; height: 120px; }
+    .loader-img { width: 90px; height: 90px; }
+    .container { margin: 30px auto; padding: 25px; }
+    .nav-link { padding: 12px 28px; font-size: 0.95rem; }
+    .section h3 { font-size: 1.8rem; }
+    .about-text { font-size: 1.05rem; padding: 20px; text-align: center; }
+    .members-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+    .moments-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .moment-card { height: 220px; }
+}

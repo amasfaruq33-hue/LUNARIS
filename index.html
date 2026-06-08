@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNARIS Guild - ROCK PS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark-theme">
+
+    <!-- LOADING SCREEN -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <h1 class="loader-logo">#LUNARIS ON TOP</h1>
+            <div class="spinner-container">
+                <div class="spinner"></div>
+                <img src="logo.jpg" alt="Logo Lunaris" class="loader-img">
+            </div>
+        </div>
+    </div>
+
+    <!-- FILE AUDIO LOKAL -->
+    <audio id="bgMusic" loop>
+        <source src="lunaris.mp3" type="audio/mpeg">
+        Browser kamu tidak support elemen audio.
+    </audio>
+
+    <div class="container">
+        <!-- NAVIGASI TABS -->
+        <nav class="navbar">
+            <button class="nav-link active" onclick="switchTab(event, 'halaman-anggota')">Anggota</button>
+            <button class="nav-link" onclick="switchTab(event, 'halaman-tentang')">Tentang Kami</button>
+            <button class="nav-link" onclick="switchTab(event, 'halaman-moments')">Moments</button>
+        </nav>
+
+        <!-- HEADER UTAMA -->
+        <header>
+            <div class="logo-wrapper">
+                <img src="logo.jpg" alt="LUNARIS Logo" class="dashboard-logo">
+            </div>
+            <h1 class="guild-name">LUNARIS</h1>
+            <h2 class="hashtag">#LUNARIS ON TOP</h2>
+        </header>
+
+        <!-- ================= HALAMAN ANGGOTA ================= -->
+        <div id="halaman-anggota" class="tab-content active">
+            <div class="section no-border">
+                <h3>Susunan Anggota</h3>
+                
+                <div class="hierarchy">
+                    <!-- LEADER -->
+                    <div class="rank-box leader">👑 SLB</div>
+                    
+                    <!-- CO-LEADERS -->
+                    <div class="co-leaders">
+                        <div class="rank-box co-leader">⭐ sammm</div>
+                        <div class="rank-box co-leader">⭐ RicoStore</div>
+                    </div>
+
+                    <!-- MEMBERS (25 ANGGOTA) -->
+                    <h4 class="members-title">Anggota Resmi</h4>
+                    <div class="members-grid">
+                        <div class="member">FORYOUDIZ</div>
+                        <div class="member">TNMD25</div>
+                        <div class="member">Swari</div>
+                        <div class="member">Vanmew</div>
+                        <div class="member">kiky</div>
+                        <div class="member">PIPI</div>
+                        <div class="member">Oky</div>
+                        <div class="member">Dermatologist</div>
+                        <div class="member">jayze</div>
+                        <div class="member">FIN</div>
+                        <div class="member">LAWSON</div>
+                        <div class="member">4rv</div>
+                        <div class="member">Karasu</div>
+                        <div class="member">Geo</div>
+                        <div class="member">ZUNAN</div>
+                        <div class="member">Kuroshi Baik</div>
+                        <div class="member">Edaa</div>
+                        <div class="member">OLD</div>
+                        <div class="member">ReyzzGo</div>
+                        <div class="member">MyClov</div>
+                        <div class="member">Mat</div>
+                        <div class="member">nvd</div>
+                        <div class="member">Gerald</div>
+                        <div class="member">Kaizashi</div>
+                        <div class="member">RAI</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= HALAMAN TENTANG KAMI ================= -->
+        <div id="halaman-tentang" class="tab-content">
+            <div class="section no-border">
+                <h3>Tentang Kami</h3>
+                <p class="about-text">
+                    <strong>LUNARIS</strong> didirikan pada 01/02/2026 di Growtopia Private Server <strong>ROCK PS (RPS)</strong>. <br><br>
+                    Kami adalah keluarga besar yang menjunjung tinggi solidaritas, kerja sama, dan persaingan yang sehat. LUNARIS bukan sekadar nama, melainkan simbol kekuatan yang bersinar di tengah gelapnya malam, mencerminkan semangat kami untuk terus mendominasi dan selalu berada di puncak.
+                </p>
+            </div>
+        </div>
+
+        <!-- ================= HALAMAN MOMENTS ================= -->
+        <div id="halaman-moments" class="tab-content">
+            <div class="section no-border">
+                <h3>LUNARIS Moments</h3>
+                <p class="moments-subtitle">Kenangan kebersamaan kami di ROCK PS</p>
+                <div class="moments-grid">
+                    
+                    <div class="moment-card">
+                        <img src="lunarisfto.jpg" alt="Momen 1" class="moment-img">
+                    </div>
+                    
+                    <div class="moment-card">
+                        <img src="momen2.jpg" alt="Momen 2" class="moment-img">
+                    </div>
+                    
+                    <div class="moment-card">
+                        <img src="momen3.jpg" alt="Momen 3" class="moment-img">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
